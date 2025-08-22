@@ -1,0 +1,14 @@
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\bin\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.exe
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\bin\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.deps.json
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\bin\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.runtimeconfig.json
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\bin\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.dll
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\bin\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.pdb
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.AssemblyInfoInputs.cache
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.AssemblyInfo.cs
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.dll
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\refint\iiiiits TV TIIIIIMEEEEE.dll
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.pdb
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\iiiiits TV TIIIIIMEEEEE.genruntimeconfig.cache
+C:\Users\Alumno\iiiiits TV TIIIIIMEEEEE\obj\Debug\net8.0\ref\iiiiits TV TIIIIIMEEEEE.dll

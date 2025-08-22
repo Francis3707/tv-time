@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "iiiiits TV TIIIIIMEEEEE/1.0.0": {
+        "runtime": {
+          "iiiiits TV TIIIIIMEEEEE.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "iiiiits TV TIIIIIMEEEEE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
